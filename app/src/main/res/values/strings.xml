@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MvvmDemo</string>
+    <string name="splash_subtitle">Kotlin + MVVM 基础工程</string>
+    <string name="detail_title_default">详情页示例</string>
+    <string name="detail_description_demo">这里演示了从 HomeFragment 使用 Bundle 向 DetailFragment 传参，并在页面内处理空值兜底逻辑。实际业务中可继续扩展为列表详情、Web 容器或订单详情页。</string>
+</resources>

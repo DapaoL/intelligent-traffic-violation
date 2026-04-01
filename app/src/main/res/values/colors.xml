@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="seed">#0F766E</color>
+    <color name="seed_dark">#115E59</color>
+    <color name="page_background">#F3F7F8</color>
+    <color name="text_primary">#12232E</color>
+    <color name="text_secondary">#52606D</color>
+    <color name="card_stroke">#D9E2EC</color>
+    <color name="bottom_navigation_active">#0F766E</color>
+    <color name="bottom_navigation_inactive">#7B8794</color>
+</resources>

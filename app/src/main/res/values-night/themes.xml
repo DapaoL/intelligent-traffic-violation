@@ -1,0 +1,14 @@
+<resources>
+
+    <style name="Base.Theme.MvvmDemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seed</item>
+        <item name="colorPrimaryContainer">@color/seed_dark</item>
+        <item name="colorSecondary">@color/seed</item>
+    </style>
+
+    <style name="Theme.MvvmDemo" parent="Base.Theme.MvvmDemo" />
+
+    <style name="Theme.MvvmDemo.Splash" parent="Theme.MvvmDemo">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+    </style>
+</resources>
