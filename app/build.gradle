@@ -3,6 +3,9 @@ plugins {
     alias(libs.plugins.kotlin.android)
 }
 
+def localProps = new Properties()
+localProps.load(rootProject.file("local.properties").newDataInputStream())
+
 android {
     namespace 'com.dapao.mvvmdemo'
     compileSdk 34
@@ -15,6 +18,13 @@ android {
         versionName "1.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // 车牌识别（OCR）凭证
+        buildConfigField "String", "BAIDU_OCR_API_KEY", "\"${localProps['BAIDU_OCR_API_KEY']}\""
+        buildConfigField "String", "BAIDU_OCR_SECRET_KEY", "\"${localProps['BAIDU_OCR_SECRET_KEY']}\""
+        // 车辆型号识别（图像分类）凭证
+        buildConfigField "String", "BAIDU_CAR_API_KEY", "\"${localProps['BAIDU_CAR_API_KEY']}\""
+        buildConfigField "String", "BAIDU_CAR_SECRET_KEY", "\"${localProps['BAIDU_CAR_SECRET_KEY']}\""
     }
 
     buildTypes {
